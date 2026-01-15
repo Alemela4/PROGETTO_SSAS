@@ -1,0 +1,28 @@
+"""
+-----------------------------------------------------------------
+Elenco delle dipendenze Python necessarie per il progetto.
+Contiene le librerie principali con le relative versioni minime.
+Utilizzare con: pip install -r requirements.txt
+-----------------------------------------------------------------
+"""
+
+# Libreria fondamentale per il calcolo numerico e operazioni su array/matrici
+numpy>=1.24.0
+
+# Libreria per la manipolazione e analisi di dati in strutture tabellari (DataFrame)
+pandas>=2.0.0
+
+# Libreria per machine learning in Python (algoritmi, preprocessing, valutazione modelli)
+scikit-learn>=1.3.0
+
+# Libreria principale per la creazione di visualizzazioni e grafici statici
+matplotlib>=3.7.0
+
+# Framework per il testing del codice Python
+pytest>=7.4.0
+
+# Libreria per visualizzazioni statistiche basata su matplotlib (grafici più eleganti)
+seaborn>=0.12.0
+
+# Libreria per il caricamento delle variabili d'ambiente da file .env
+python-dotenv>=1.0.0

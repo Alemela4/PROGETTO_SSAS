@@ -1,0 +1,135 @@
+{
+  "timestamp": "2026-01-13T15:55:11.526835",
+  "totale_studenti": 7,
+  "studenti": [
+    {
+      "id": 3,
+      "nome": "Giulia",
+      "cognome": "Bianchi",
+      "email": "giulia.bianchi@scuola.it",
+      "classe": "5B",
+      "data_inserimento": "2026-01-13 11:18:55",
+      "media": 8.75,
+      "numero_voti": 2,
+      "voti": [
+        {
+          "materia": "Italiano",
+          "voto": 8.5,
+          "data": "2024-01-16",
+          "sufficiente": true
+        },
+        {
+          "materia": "Matematica",
+          "voto": 9.0,
+          "data": "2024-01-15",
+          "sufficiente": true
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "nome": "Luca",
+      "cognome": "Gialli",
+      "email": "luca.gialli@scuola.it",
+      "classe": "5B",
+      "data_inserimento": "2026-01-13 14:55:02",
+      "media": 0.0,
+      "numero_voti": 0,
+      "voti": []
+    },
+    {
+      "id": 4,
+      "nome": "Anna",
+      "cognome": "Neri",
+      "email": "anna.neri@scuola.it",
+      "classe": "5B",
+      "data_inserimento": "2026-01-13 11:18:55",
+      "media": 5.75,
+      "numero_voti": 2,
+      "voti": [
+        {
+          "materia": "Italiano",
+          "voto": 6.0,
+          "data": "2024-01-16",
+          "sufficiente": true
+        },
+        {
+          "materia": "Matematica",
+          "voto": 5.5,
+          "data": "2024-01-15",
+          "sufficiente": false
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "nome": "Marco",
+      "cognome": "Polo",
+      "email": "marco.polo@scuola.it",
+      "classe": "5A",
+      "data_inserimento": "2026-01-13 11:19:16",
+      "media": 0.0,
+      "numero_voti": 0,
+      "voti": []
+    },
+    {
+      "id": 6,
+      "nome": "Nico",
+      "cognome": "Pozzi",
+      "email": "nico.pozzi@scuola.it",
+      "classe": "5B",
+      "data_inserimento": "2026-01-13 11:23:28",
+      "media": 0.0,
+      "numero_voti": 0,
+      "voti": []
+    },
+    {
+      "id": 1,
+      "nome": "Mario",
+      "cognome": "Rossi",
+      "email": "mario.rossi@scuola.it",
+      "classe": "5A",
+      "data_inserimento": "2026-01-13 11:18:55",
+      "media": 7.75,
+      "numero_voti": 2,
+      "voti": [
+        {
+          "materia": "Italiano",
+          "voto": 8.0,
+          "data": "2024-01-16",
+          "sufficiente": true
+        },
+        {
+          "materia": "Matematica",
+          "voto": 7.5,
+          "data": "2024-01-15",
+          "sufficiente": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nome": "Luigi",
+      "cognome": "Verdi",
+      "email": "luigi.verdi@scuola.it",
+      "classe": "5A",
+      "data_inserimento": "2026-01-13 11:18:55",
+      "media": 6.75,
+      "numero_voti": 2,
+      "voti": [
+        {
+          "materia": "Italiano",
+          "voto": 7.0,
+          "data": "2024-01-16",
+          "sufficiente": true
+        },
+        {
+          "materia": "Matematica",
+          "voto": 6.5,
+          "data": "2024-01-15",
+          "sufficiente": true
+        }
+      ]
+    }
+  ]
+}

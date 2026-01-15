@@ -1,0 +1,7 @@
+2026-01-12 17:46:07,853 - __main__ - INFO - Avvio SSAS con args: Namespace(gui=False, backup=False, ml=False, test=False, force=False)
+2026-01-12 17:46:07,883 - __main__ - INFO - ✓ numpy disponibile
+2026-01-12 17:46:08,017 - __main__ - INFO - ✓ pandas disponibile
+2026-01-12 17:46:08,017 - __main__ - WARNING - ✗ scikit-learn non trovato
+2026-01-12 17:46:08,063 - __main__ - INFO - ✓ matplotlib disponibile
+2026-01-12 17:46:08,585 - __main__ - INFO - ✓ seaborn disponibile
+2026-01-12 17:46:17,584 - __main__ - ERROR - Errore avvio GUI: 'SSASGUI' object has no attribute 'add_student'

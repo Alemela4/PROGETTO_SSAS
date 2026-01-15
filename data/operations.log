@@ -1,0 +1,5 @@
+{"timestamp": "2026-01-13T12:19:16.928408", "operation": "add_student", "details": "id=5, nome=Marco"}
+{"timestamp": "2026-01-13T12:23:28.110064", "operation": "add_student", "details": "id=6, nome=Nico"}
+{"timestamp": "2026-01-13T12:23:35.113880", "operation": "create_backup", "details": "file=data/backup_db/backup_20260113_122333.db, export=True"}
+{"timestamp": "2026-01-13T13:51:26.666548", "operation": "train_model", "details": "accuracy=65.00%"}
+{"timestamp": "2026-01-13T13:51:36.793530", "operation": "analyze_class", "details": "classe=5A"}

@@ -1,0 +1,9 @@
+ID_Voto,ID_Studente,Studente,Classe,Materia,Voto,Data,Sufficiente
+2,1,Mario Rossi,5A,Italiano,8.00,2024-01-16,SI
+4,2,Luigi Verdi,5A,Italiano,7.00,2024-01-16,SI
+6,3,Giulia Bianchi,5B,Italiano,8.50,2024-01-16,SI
+8,4,Anna Neri,5B,Italiano,6.00,2024-01-16,SI
+1,1,Mario Rossi,5A,Matematica,7.50,2024-01-15,SI
+3,2,Luigi Verdi,5A,Matematica,6.50,2024-01-15,SI
+5,3,Giulia Bianchi,5B,Matematica,9.00,2024-01-15,SI
+7,4,Anna Neri,5B,Matematica,5.50,2024-01-15,NO

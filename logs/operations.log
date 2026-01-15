@@ -1,0 +1,4 @@
+[2026-01-13 15:44:33] analyze_student: id=2
+[2026-01-13 15:44:59] run_clustering: n_clusters=2
+[2026-01-13 15:55:02] add_student: id=7, nome=Luca
+[2026-01-13 15:55:13] create_backup: file=data/backup_db/backup_20260113_155511.db, export=True

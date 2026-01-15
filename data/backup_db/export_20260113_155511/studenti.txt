@@ -1,0 +1,78 @@
+============================================================
+ELENCO STUDENTI - SSAS Sistema
+============================================================
+Data generazione: 2026-01-13 15:55:11
+Totale studenti: 7
+------------------------------------------------------------
+
+👤 Giulia Bianchi
+   📋 ID: 3
+   📧 Email: giulia.bianchi@scuola.it
+   🏫 Classe: 5B
+   📊 Media: 8.75
+   📝 Voti registrati: 2
+   🎯 Ultimi voti: Italiano: 8.5 (2024-01-16), Matematica: 9.0 (2024-01-15)
+   💡 OTTIMO: Continua così!
+----------------------------------------
+👤 Luca Gialli
+   📋 ID: 7
+   📧 Email: luca.gialli@scuola.it
+   🏫 Classe: 5B
+   📊 Media: 0.00
+   📝 Voti registrati: 0
+   📋 Nessun voto registrato
+----------------------------------------
+👤 Anna Neri
+   📋 ID: 4
+   📧 Email: anna.neri@scuola.it
+   🏫 Classe: 5B
+   📊 Media: 5.75
+   📝 Voti registrati: 2
+   🎯 Ultimi voti: Italiano: 6.0 (2024-01-16), Matematica: 5.5 (2024-01-15)
+   ⚠️  ATTENZIONE: Richiesto recupero!
+----------------------------------------
+👤 Marco Polo
+   📋 ID: 5
+   📧 Email: marco.polo@scuola.it
+   🏫 Classe: 5A
+   📊 Media: 0.00
+   📝 Voti registrati: 0
+   📋 Nessun voto registrato
+----------------------------------------
+👤 Nico Pozzi
+   📋 ID: 6
+   📧 Email: nico.pozzi@scuola.it
+   🏫 Classe: 5B
+   📊 Media: 0.00
+   📝 Voti registrati: 0
+   📋 Nessun voto registrato
+----------------------------------------
+👤 Mario Rossi
+   📋 ID: 1
+   📧 Email: mario.rossi@scuola.it
+   🏫 Classe: 5A
+   📊 Media: 7.75
+   📝 Voti registrati: 2
+   🎯 Ultimi voti: Italiano: 8.0 (2024-01-16), Matematica: 7.5 (2024-01-15)
+   📚 BUONO: Puoi ancora migliorare!
+----------------------------------------
+👤 Luigi Verdi
+   📋 ID: 2
+   📧 Email: luigi.verdi@scuola.it
+   🏫 Classe: 5A
+   📊 Media: 6.75
+   📝 Voti registrati: 2
+   🎯 Ultimi voti: Italiano: 7.0 (2024-01-16), Matematica: 6.5 (2024-01-15)
+   📚 BUONO: Puoi ancora migliorare!
+----------------------------------------
+
+============================================================
+📊 STATISTICHE RIEPILOGATIVE
+============================================================
+   Media generale: 7.25
+   Media più alta: 8.75
+   Media più bassa: 5.75
+
+🏫 DISTRIBUZIONE PER CLASSE:
+   • 5A: 3 studenti
+   • 5B: 4 studenti
